@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CeraVe | Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f7fbff;
+color:#1d3557;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#ffffff;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#0057B8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#1d3557;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#0057B8;
+}
+
+/* HERO */
+
+.hero{
+margin-top:85px;
+height:75vh;
+background:url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1600") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,40,80,.55);
+}
+
+.hero-content{
+position:relative;
+color:white;
+text-align:center;
+max-width:800px;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:19px;
+line-height:1.8;
+}
+
+.hero-content a{
+display:inline-block;
+margin-top:35px;
+padding:15px 38px;
+background:white;
+color:#0057B8;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.4s;
+}
+
+.hero-content a:hover{
+transform:translateY(-5px);
+}
+
+/* INTRO */
+
+.intro{
+padding:90px 8%;
+text-align:center;
+}
+
+.intro h2{
+font-size:42px;
+color:#0057B8;
+margin-bottom:20px;
+}
+
+.intro p{
+max-width:850px;
+margin:auto;
+line-height:1.9;
+font-size:17px;
+color:#666;
+}
+
+/* GALLERY GRID */
+
+.gallery{
+padding:20px 8% 90px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.image-card{
+position:relative;
+overflow:hidden;
+border-radius:22px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+cursor:pointer;
+}
+
+.image-card img{
+width:100%;
+height:360px;
+object-fit:cover;
+transition:.6s;
+display:block;
+}
+
+.image-card:hover img{
+transform:scale(1.08);
+}
+
+.overlay{
+position:absolute;
+left:0;
+bottom:-100%;
+width:100%;
+padding:25px;
+background:linear-gradient(to top,rgba(0,0,0,.75),transparent);
+color:white;
+transition:.5s;
+}
+
+.image-card:hover .overlay{
+bottom:0;
+}
+
+.overlay h3{
+margin-bottom:10px;
+font-size:26px;
+}
+
+.overlay p{
+font-size:15px;
+line-height:1.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+
+CeraVe
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Our Gallery</h1>
+
+<p>
+
+Explore our skincare collection, dermatologist-inspired formulas,
+healthy skin transformations, and the science behind radiant skin.
+
+</p>
+
+<a href="#">Explore Collection</a>
+
+</div>
+
+</section>
+
+<section class="intro">
+
+<h2>Discover Healthy Skin</h2>
+
+<p>
+
+Browse through our premium skincare gallery featuring moisturizers,
+cleansers, hydrating creams, ceramide-rich formulas, and inspiring
+moments that reflect CeraVe's commitment to healthy, beautiful skin.
+
+</p>
+
+</section>
+
+<section class="gallery">
+
+<div class="image-card">
+
+<img src="https://images.unsplash.com/photo-1556228578-dd6c6c655653?w=900" alt="">
+
+<div class="overlay">
+
+<h3>Daily Cleansing</h3>
+
+<p>
+
+Gentle cleansers designed to remove impurities while protecting the skin barrier.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="image-card">
+
+<img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=900" alt="">
+
+<div class="overlay">
+
+<h3>Deep Hydration</h3>
+
+<p>
+
+Hydrating skincare essentials formulated with ceramides and hyaluronic acid.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="image-card">
+
+<img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=900" alt="">
+
+<div class="overlay">
+
+<h3>Healthy Glow</h3>
+
+<p>
+
+Reveal soft, radiant, and healthy-looking skin every single day.
+
+</p>
+
+</div>
+
+</div>
+<div class="image-card">
+
+<img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=900" alt="Skincare Routine">
+
+<div class="overlay">
+
+<h3>Skincare Routine</h3>
+
+<p>
+
+Build a simple yet effective morning and evening skincare routine for healthy, glowing skin.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="image-card">
+
+<img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=900" alt="Moisturizer">
+
+<div class="overlay">
+
+<h3>Barrier Repair</h3>
+
+<p>
+
+Ceramide-rich moisturizers help restore the skin barrier and provide long-lasting hydration.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="image-card">
+
+<img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=900" alt="Healthy Skin">
+
+<div class="overlay">
+
+<h3>Everyday Confidence</h3>
+
+<p>
+
+Healthy skin starts with gentle care, consistency, and dermatologist-inspired products.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+/* FEATURED PRODUCTS */
+
+.featured{
+padding:90px 8%;
+background:#ffffff;
+}
+
+.featured h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:20px;
+}
+
+.featured p{
+text-align:center;
+max-width:800px;
+margin:0 auto 60px;
+line-height:1.9;
+color:#666;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.product-card{
+background:#f7fbff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+}
+
+.product-card img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.product-info{
+padding:25px;
+text-align:center;
+}
+
+.product-info h3{
+color:#0057B8;
+margin-bottom:12px;
+font-size:24px;
+}
+
+.product-info p{
+color:#666;
+line-height:1.8;
+font-size:15px;
+}
+
+</style>
+
+<section class="featured">
+
+<h2>Featured Collection</h2>
+
+<p>
+
+Explore our most-loved skincare essentials designed to cleanse, hydrate,
+restore, and protect your skin every day.
+
+</p>
+
+<div class="product-grid">
+
+<div class="product-card">
+
+<img src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?w=900" alt="Cleanser">
+
+<div class="product-info">
+
+<h3>Hydrating Cleanser</h3>
+
+<p>
+
+A gentle cleanser that removes dirt and excess oil while maintaining the skin's natural moisture barrier.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="https://images.unsplash.com/photo-1601612628452-9e99ced43524?w=900" alt="Moisturizer">
+
+<div class="product-info">
+
+<h3>Moisturizing Cream</h3>
+
+<p>
+
+Enriched with ceramides and hyaluronic acid to deliver deep hydration without feeling heavy.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=900" alt="Sunscreen">
+
+<div class="product-info">
+
+<h3>Daily Sunscreen</h3>
+
+<p>
+
+Lightweight SPF protection that helps defend against harmful UV rays while keeping skin hydrated.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+/* INGREDIENTS */
+
+.ingredients{
+padding:90px 8%;
+background:#eef6ff;
+}
+
+.ingredients h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:50px;
+}
+
+.ing-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.ing-box{
+background:#fff;
+padding:35px;
+border-radius:20px;
+box-shadow:0 8px 22px rgba(0,0,0,.08);
+text-align:center;
+transition:.4s;
+}
+
+.ing-box:hover{
+transform:translateY(-8px);
+}
+
+.ing-box h3{
+margin-bottom:15px;
+color:#0057B8;
+}
+
+.ing-box p{
+color:#666;
+line-height:1.8;
+}
+
+</style>
+
+<section class="ingredients">
+
+<h2>Key Ingredients</h2>
+
+<div class="ing-grid">
+
+<div class="ing-box">
+
+<h3>Ceramides</h3>
+
+<p>
+
+Restore and strengthen the skin barrier while locking in essential moisture.
+
+</p>
+
+</div>
+
+<div class="ing-box">
+
+<h3>Hyaluronic Acid</h3>
+
+<p>
+
+Provides long-lasting hydration and leaves skin feeling soft, smooth, and refreshed.
+
+</p>
+
+</div>
+
+<div class="ing-box">
+
+<h3>Niacinamide</h3>
+
+<p>
+
+Helps calm the skin, reduce redness, and improve overall skin texture.
+
+</p>
+
+</div>
+
+<div class="ing-box">
+
+<h3>Glycerin</h3>
+
+<p>
+
+Draws moisture into the skin to keep it hydrated throughout the day.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<style>
+
+/* RESULTS SECTION */
+
+.results{
+padding:90px 8%;
+background:#ffffff;
+}
+
+.results h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:20px;
+}
+
+.results p{
+text-align:center;
+max-width:800px;
+margin:0 auto 50px;
+color:#666;
+line-height:1.9;
+}
+
+.result-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.result-card{
+background:#f8fbff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.result-card:hover{
+transform:translateY(-10px);
+}
+
+.result-card img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+.result-content{
+padding:25px;
+}
+
+.result-content h3{
+color:#0057B8;
+margin-bottom:12px;
+}
+
+.result-content p{
+text-align:left;
+margin:0;
+line-height:1.8;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+padding:90px 8%;
+background:#eef6ff;
+}
+
+.testimonials h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:50px;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.testimonial{
+background:#fff;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.testimonial:hover{
+transform:translateY(-8px);
+}
+
+.testimonial p{
+line-height:1.9;
+color:#666;
+margin-bottom:20px;
+}
+
+.testimonial h4{
+color:#0057B8;
+}
+
+/* CTA */
+
+.cta{
+padding:90px 8%;
+background:linear-gradient(135deg,#0057B8,#4A90E2);
+color:#fff;
+text-align:center;
+}
+
+.cta h2{
+font-size:46px;
+margin-bottom:20px;
+}
+
+.cta p{
+max-width:750px;
+margin:auto;
+line-height:1.9;
+margin-bottom:35px;
+}
+
+.cta a{
+display:inline-block;
+padding:16px 40px;
+background:#fff;
+color:#0057B8;
+text-decoration:none;
+font-weight:600;
+border-radius:40px;
+transition:.4s;
+}
+
+.cta a:hover{
+transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+footer{
+background:#0d2340;
+color:#fff;
+padding:70px 8% 30px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+margin-bottom:40px;
+}
+
+.footer-box h3{
+margin-bottom:18px;
+font-size:24px;
+}
+
+.footer-box p{
+line-height:1.8;
+color:#d6e5f7;
+}
+
+.footer-box ul{
+list-style:none;
+}
+
+.footer-box ul li{
+margin-bottom:12px;
+}
+
+.footer-box ul li a{
+text-decoration:none;
+color:#d6e5f7;
+transition:.3s;
+}
+
+.footer-box ul li a:hover{
+color:#fff;
+padding-left:6px;
+}
+
+.newsletter input{
+width:100%;
+padding:14px;
+margin:15px 0;
+border:none;
+border-radius:30px;
+outline:none;
+}
+
+.newsletter button{
+padding:14px 35px;
+border:none;
+background:#0057B8;
+color:#fff;
+border-radius:30px;
+cursor:pointer;
+transition:.3s;
+}
+
+.newsletter button:hover{
+background:#4A90E2;
+}
+
+.footer-bottom{
+border-top:1px solid rgba(255,255,255,.15);
+padding-top:20px;
+text-align:center;
+color:#d6e5f7;
+font-size:15px;
+}
+
+</style>
+
+<section class="results">
+
+<h2>Healthy Skin Results</h2>
+
+<p>
+
+Consistency, hydration, and dermatologist-developed skincare can help support healthier-looking skin over time.
+
+</p>
+
+<div class="result-grid">
+
+<div class="result-card">
+
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900" alt="Healthy Skin">
+
+<div class="result-content">
+
+<h3>Hydrated Complexion</h3>
+
+<p>
+
+Skin appears softer, smoother, and deeply moisturized with a strengthened skin barrier.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=900" alt="Glowing Skin">
+
+<div class="result-content">
+
+<h3>Radiant Glow</h3>
+
+<p>
+
+Daily skincare routines help improve overall skin texture and maintain a healthy glow.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="result-card">
+
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900" alt="Fresh Skin">
+
+<div class="result-content">
+
+<h3>Fresh Everyday Look</h3>
+
+<p>
+
+Gentle cleansing and hydration support comfortable, refreshed skin throughout the day.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2>What Our Community Says</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+
+<p>
+
+"My skin feels so much softer and more hydrated. The routine is simple and effective."
+
+</p>
+
+<h4>— Sarah M.</h4>
+
+</div>
+
+<div class="testimonial">
+
+<p>
+
+"I love how gentle these products feel. My skin barrier has never felt healthier."
+
+</p>
+
+<h4>— Emily R.</h4>
+
+</div>
+
+<div class="testimonial">
+
+<p>
+
+"The hydration lasts all day, and my skin looks fresh without feeling greasy."
+
+</p>
+
+<h4>— Jessica L.</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Start Your Healthy Skin Journey</h2>
+
+<p>
+
+Explore dermatologist-inspired skincare designed to cleanse, hydrate, and protect your skin every day.
+
+</p>
+
+<a href="contact.html">Contact Us</a>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div class="footer-box">
+
+<h3>CeraVe</h3>
+
+<p>
+
+Dermatologist-developed skincare focused on restoring the skin barrier with essential ceramides and lasting hydration.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Collections</h3>
+
+<ul>
+
+<li><a href="#">Cleansers</a></li>
+<li><a href="#">Moisturizers</a></li>
+<li><a href="#">Serums</a></li>
+<li><a href="#">Sunscreens</a></li>
+<li><a href="#">Body Care</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box newsletter">
+
+<h3>Newsletter</h3>
+
+<p>
+
+Subscribe for skincare tips, product updates, and exclusive offers.
+
+</p>
+
+<input type="email" placeholder="Enter your email">
+
+<button>Subscribe</button>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 CeraVe. All Rights Reserved. Designed with ❤️ for healthy, hydrated skin.
+
+</div>
+
+</footer>
+
+</body>
+</html>

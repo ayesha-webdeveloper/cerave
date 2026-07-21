@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | CeraVe</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8fbff;
+color:#1b2b45;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#0057B8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#1b2b45;
+font-weight:500;
+transition:.4s;
+}
+
+nav ul li a:hover{
+color:#0057B8;
+}
+
+/* HERO */
+
+.hero{
+margin-top:90px;
+height:80vh;
+background:url("https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=1600") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,38,77,.55);
+}
+
+.hero-content{
+position:relative;
+color:white;
+text-align:center;
+max-width:750px;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:58px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:18px;
+line-height:1.8;
+}
+
+.hero-content button{
+margin-top:35px;
+padding:15px 40px;
+background:#0057B8;
+color:white;
+border:none;
+border-radius:40px;
+font-size:17px;
+cursor:pointer;
+transition:.4s;
+}
+
+.hero-content button:hover{
+background:#003f86;
+transform:translateY(-4px);
+}
+
+/* INTRO */
+
+.intro{
+padding:90px 9%;
+text-align:center;
+}
+
+.intro h2{
+font-size:40px;
+margin-bottom:20px;
+color:#0057B8;
+}
+
+.intro p{
+font-size:17px;
+line-height:1.9;
+max-width:850px;
+margin:auto;
+color:#555;
+}
+
+/* SERVICE CARDS */
+
+.services{
+padding:30px 8% 90px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:35px;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#0057B8;
+margin-bottom:15px;
+font-size:26px;
+}
+
+.card p{
+line-height:1.9;
+color:#666;
+}
+
+.card a{
+display:inline-block;
+margin-top:25px;
+text-decoration:none;
+background:#0057B8;
+color:white;
+padding:12px 28px;
+border-radius:30px;
+}
+
+.card a:hover{
+background:#003f86;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+CeraVe
+</div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Professional Skincare Services</h1>
+
+<p>
+Healthy skin begins with the right care. Discover dermatologist-inspired
+services designed to hydrate, restore, and protect every skin type.
+</p>
+
+<button>Book Consultation</button>
+
+</div>
+
+</section>
+
+<section class="intro">
+
+<h2>Our Expertise</h2>
+
+<p>
+
+At CeraVe, our skincare services are inspired by science and powered by
+essential ceramides. Whether you're dealing with dryness, acne, sensitivity,
+or simply maintaining healthy skin, our specialists provide customized
+solutions for every skincare journey.
+
+</p>
+
+</section>
+
+<section class="services">
+
+<div class="card">
+
+<h3>Skin Analysis</h3>
+
+<p>
+
+A detailed examination of your skin type and concerns to create a
+personalized skincare routine.
+
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+<div class="card">
+
+<h3>Acne Treatment</h3>
+
+<p>
+
+Professional acne management focused on reducing breakouts, calming
+inflammation, and restoring confidence.
+
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+<div class="card">
+
+<h3>Hydration Therapy</h3>
+
+<p>
+
+Restore moisture levels with deeply hydrating treatments designed to
+strengthen your skin barrier.
+
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+<div class="card">
+
+<h3>Sensitive Skin Care</h3>
+
+<p>
+
+Gentle treatments specially designed for sensitive skin. Our experts help
+reduce redness, irritation, and discomfort while strengthening the skin's
+natural protective barrier.
+
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+<div class="card">
+
+<h3>Barrier Repair Therapy</h3>
+
+<p>
+
+Restore damaged skin barriers using ceramide-rich skincare solutions that
+lock in moisture and defend against environmental stressors.
+
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+<div class="card">
+
+<h3>Anti-Aging Solutions</h3>
+
+<p>
+
+Target fine lines, uneven texture, and dullness with dermatologist-inspired
+treatments that promote smoother, healthier-looking skin.
+
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+<div class="card">
+
+<h3>Daily Routine Consultation</h3>
+
+<p>
+
+Receive a personalized morning and evening skincare routine tailored to your
+skin type, concerns, and lifestyle for long-lasting healthy skin.
+
+</p>
+
+<a href="#">Learn More</a>
+
+</div>
+
+</section>
+
+<style>
+
+.why{
+padding:90px 8%;
+background:white;
+}
+
+.why h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:60px;
+}
+
+.why-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.why-box{
+background:#f8fbff;
+padding:35px;
+border-radius:18px;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+transition:.4s;
+text-align:center;
+}
+
+.why-box:hover{
+transform:translateY(-8px);
+}
+
+.why-box h3{
+margin-bottom:15px;
+font-size:24px;
+color:#0057B8;
+}
+
+.why-box p{
+color:#666;
+line-height:1.8;
+}
+
+</style>
+
+<section class="why">
+
+<h2>Why Choose CeraVe?</h2>
+
+<div class="why-grid">
+
+<div class="why-box">
+
+<h3>Dermatologist Developed</h3>
+
+<p>
+
+Trusted skincare formulas developed alongside dermatologists to ensure
+effective and gentle results.
+
+</p>
+
+</div>
+
+<div class="why-box">
+
+<h3>Essential Ceramides</h3>
+
+<p>
+
+Our services focus on restoring the skin barrier with three essential
+ceramides for lasting hydration.
+
+</p>
+
+</div>
+
+<div class="why-box">
+
+<h3>Suitable For All Skin Types</h3>
+
+<p>
+
+From dry and oily skin to combination and sensitive skin, we create routines
+that fit your individual needs.
+
+</p>
+
+</div>
+
+<div class="why-box">
+
+<h3>Science Backed Care</h3>
+
+<p>
+
+Every recommendation is based on research, ensuring healthy, balanced, and
+protected skin.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.faq{
+padding:90px 8%;
+background:#eef5fc;
+}
+
+.faq h2{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#0057B8;
+}
+
+.faq-item{
+background:white;
+padding:28px;
+margin-bottom:25px;
+border-radius:15px;
+box-shadow:0 6px 20px rgba(0,0,0,.08);
+}
+
+.faq-item h3{
+margin-bottom:12px;
+color:#0057B8;
+}
+
+.faq-item p{
+line-height:1.8;
+color:#666;
+}
+
+</style>
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>Are your services suitable for sensitive skin?</h3>
+
+<p>
+
+Yes. Every consultation begins with understanding your skin's needs, allowing
+us to recommend gentle, dermatologist-inspired solutions.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Do I need a consultation before starting?</h3>
+
+<p>
+
+A consultation helps us understand your skin concerns and recommend the most
+effective skincare routine and treatments.
+
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>Can I combine multiple services?</h3>
+
+<p>
+
+Absolutely. Many clients benefit from combining hydration, barrier repair,
+and routine consultations for optimal results.
+
+</p>
+
+</div>
+
+</section>
+<style>
+
+/* CTA SECTION */
+
+.cta{
+background:linear-gradient(135deg,#0057B8,#4A90E2);
+padding:90px 8%;
+text-align:center;
+color:white;
+}
+
+.cta h2{
+font-size:46px;
+margin-bottom:20px;
+}
+
+.cta p{
+font-size:18px;
+max-width:750px;
+margin:auto;
+line-height:1.9;
+margin-bottom:35px;
+}
+
+.cta a{
+display:inline-block;
+padding:16px 40px;
+background:white;
+color:#0057B8;
+text-decoration:none;
+font-weight:600;
+border-radius:40px;
+transition:.4s;
+}
+
+.cta a:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+/* CONTACT INFO */
+
+.contact-info{
+padding:90px 8%;
+background:#f8fbff;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.info-box{
+background:white;
+padding:35px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.info-box:hover{
+transform:translateY(-8px);
+}
+
+.info-box h3{
+color:#0057B8;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.info-box p{
+color:#666;
+line-height:1.8;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f2746;
+color:white;
+padding:70px 8% 30px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+margin-bottom:40px;
+}
+
+.footer-box h3{
+margin-bottom:20px;
+font-size:24px;
+}
+
+.footer-box p{
+line-height:1.8;
+color:#d7e5f7;
+}
+
+.footer-box ul{
+list-style:none;
+}
+
+.footer-box ul li{
+margin-bottom:12px;
+}
+
+.footer-box ul li a{
+text-decoration:none;
+color:#d7e5f7;
+transition:.3s;
+}
+
+.footer-box ul li a:hover{
+color:white;
+padding-left:6px;
+}
+
+.newsletter input{
+width:100%;
+padding:14px;
+margin:15px 0;
+border:none;
+border-radius:30px;
+outline:none;
+}
+
+.newsletter button{
+padding:14px 35px;
+border:none;
+background:#0057B8;
+color:white;
+border-radius:30px;
+cursor:pointer;
+transition:.4s;
+}
+
+.newsletter button:hover{
+background:#4A90E2;
+}
+
+.footer-bottom{
+border-top:1px solid rgba(255,255,255,.15);
+padding-top:20px;
+text-align:center;
+color:#d7e5f7;
+font-size:15px;
+}
+
+</style>
+
+<section class="cta">
+
+<h2>Healthy Skin Starts Today</h2>
+
+<p>
+
+Whether you're looking to repair your skin barrier, treat acne, or build the
+perfect skincare routine, our dermatologist-inspired care is here to help you
+achieve healthy, hydrated skin every day.
+
+</p>
+
+<a href="contact.html">Book Your Consultation</a>
+
+</section>
+
+<section class="contact-info">
+
+<div class="info-box">
+<h3>📍 Visit Us</h3>
+<p>
+123 Skincare Avenue<br>
+Healthy Skin City
+</p>
+</div>
+
+<div class="info-box">
+<h3>📞 Call Us</h3>
+<p>
++1 (234) 567-8900<br>
+Mon – Sat
+</p>
+</div>
+
+<div class="info-box">
+<h3>✉ Email</h3>
+<p>
+support@cerave.com<br>
+info@cerave.com
+</p>
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div class="footer-box">
+
+<h3>CeraVe</h3>
+
+<p>
+
+Developed with dermatologists, CeraVe provides effective skincare solutions
+designed to restore the skin barrier and deliver lasting hydration.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Our Services</h3>
+
+<ul>
+
+<li><a href="#">Skin Analysis</a></li>
+<li><a href="#">Acne Treatment</a></li>
+<li><a href="#">Barrier Repair</a></li>
+<li><a href="#">Hydration Therapy</a></li>
+<li><a href="#">Routine Consultation</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box newsletter">
+
+<h3>Newsletter</h3>
+
+<p>
+
+Subscribe to receive skincare tips, product updates, and exclusive offers.
+
+</p>
+
+<input type="email" placeholder="Enter your email">
+
+<button>Subscribe</button>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 CeraVe. All Rights Reserved. Designed with ❤️ for Healthy Skin.
+
+</div>
+
+</footer>
+
+</body>
+</html>

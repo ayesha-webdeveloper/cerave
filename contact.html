@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CeraVe | Contact Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f7fbff;
+color:#1d3557;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#ffffff;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:#0057B8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#1d3557;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#0057B8;
+}
+
+/* HERO */
+
+.hero{
+margin-top:85px;
+height:70vh;
+background:url("https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=1600") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,40,80,.60);
+}
+
+.hero-content{
+position:relative;
+text-align:center;
+color:white;
+max-width:800px;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:58px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:18px;
+line-height:1.9;
+}
+
+.hero-content a{
+display:inline-block;
+margin-top:35px;
+padding:15px 38px;
+background:white;
+color:#0057B8;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.4s;
+}
+
+.hero-content a:hover{
+transform:translateY(-5px);
+}
+
+/* INTRO */
+
+.intro{
+padding:90px 8% 50px;
+text-align:center;
+}
+
+.intro h2{
+font-size:42px;
+color:#0057B8;
+margin-bottom:20px;
+}
+
+.intro p{
+max-width:850px;
+margin:auto;
+line-height:1.9;
+color:#666;
+font-size:17px;
+}
+
+/* CONTACT FORM */
+
+.contact-section{
+padding:40px 8% 90px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:50px;
+align-items:center;
+}
+
+.contact-image img{
+width:100%;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,.12);
+}
+
+.form-box{
+background:white;
+padding:45px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.form-box h2{
+color:#0057B8;
+margin-bottom:25px;
+font-size:34px;
+}
+
+.input-group{
+margin-bottom:20px;
+}
+
+.input-group input,
+.input-group textarea{
+width:100%;
+padding:16px;
+border:1px solid #d9e6f5;
+border-radius:12px;
+font-size:15px;
+outline:none;
+transition:.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+border-color:#0057B8;
+}
+
+.input-group textarea{
+height:160px;
+resize:none;
+}
+
+.form-box button{
+width:100%;
+padding:16px;
+border:none;
+background:#0057B8;
+color:white;
+font-size:17px;
+font-weight:600;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+.form-box button:hover{
+background:#00489a;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">CeraVe</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Contact Us</h1>
+
+<p>
+
+We're here to help you achieve healthier, happier skin. Reach out with your questions, skincare concerns, or product inquiries.
+
+</p>
+
+<a href="#contact-form">Send a Message</a>
+
+</div>
+
+</section>
+
+<section class="intro">
+
+<h2>We're Here For You</h2>
+
+<p>
+
+Whether you need help choosing the right skincare routine, have questions about our products, or simply want expert guidance, our team is always ready to assist you.
+
+</p>
+
+</section>
+
+<section class="contact-section" id="contact-form">
+
+<div class="contact-image">
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=900" alt="Skincare Consultation">
+
+</div>
+
+<div class="form-box">
+
+<h2>Send Us a Message</h2>
+
+<form>
+
+<div class="input-group">
+<input type="text" placeholder="Full Name" required>
+</div>
+
+<div class="input-group">
+<input type="email" placeholder="Email Address" required>
+</div>
+
+<div class="input-group">
+<input type="text" placeholder="Subject">
+</div>
+
+<div class="input-group">
+<textarea placeholder="Write your message here..."></textarea>
+</div>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+<style>
+
+/* CONTACT DETAILS */
+
+.contact-details{
+padding:90px 8%;
+background:#eef6ff;
+}
+
+.contact-details h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:18px;
+}
+
+.contact-details .subtitle{
+text-align:center;
+max-width:750px;
+margin:0 auto 55px;
+color:#666;
+line-height:1.8;
+}
+
+.details-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.detail-card{
+background:#ffffff;
+padding:35px;
+border-radius:22px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+text-align:center;
+transition:.4s;
+}
+
+.detail-card:hover{
+transform:translateY(-10px);
+}
+
+.icon{
+width:70px;
+height:70px;
+background:#0057B8;
+color:#fff;
+margin:0 auto 20px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+}
+
+.detail-card h3{
+color:#0057B8;
+margin-bottom:15px;
+font-size:24px;
+}
+
+.detail-card p{
+color:#666;
+line-height:1.8;
+}
+
+/* BUSINESS HOURS */
+
+.hours{
+padding:90px 8%;
+background:#ffffff;
+}
+
+.hours-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:50px;
+align-items:center;
+}
+
+.hours-image img{
+width:100%;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,.1);
+}
+
+.hours-box{
+background:#f7fbff;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.hours-box h2{
+font-size:38px;
+color:#0057B8;
+margin-bottom:25px;
+}
+
+.hours-box ul{
+list-style:none;
+}
+
+.hours-box ul li{
+display:flex;
+justify-content:space-between;
+padding:16px 0;
+border-bottom:1px solid #dbe8f6;
+font-size:17px;
+color:#555;
+}
+
+.hours-box ul li:last-child{
+border-bottom:none;
+}
+
+/* MAP */
+
+.map-section{
+padding:90px 8%;
+background:#eef6ff;
+}
+
+.map-section h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:20px;
+}
+
+.map-section p{
+text-align:center;
+max-width:700px;
+margin:0 auto 40px;
+color:#666;
+line-height:1.8;
+}
+
+.map{
+overflow:hidden;
+border-radius:25px;
+box-shadow:0 12px 30px rgba(0,0,0,.1);
+}
+
+.map iframe{
+width:100%;
+height:450px;
+border:0;
+display:block;
+}
+
+</style>
+
+<section class="contact-details">
+
+<h2>Get In Touch</h2>
+
+<p class="subtitle">
+
+Our skincare specialists are here to answer your questions and help you build the perfect routine.
+
+</p>
+
+<div class="details-grid">
+
+<div class="detail-card">
+
+<div class="icon">📍</div>
+
+<h3>Visit Us</h3>
+
+<p>
+
+123 Healthy Skin Avenue<br>
+New York, NY 10001
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<div class="icon">📞</div>
+
+<h3>Call Us</h3>
+
+<p>
+
++1 (234) 567-8900<br>
+Monday – Saturday
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<div class="icon">✉️</div>
+
+<h3>Email Us</h3>
+
+<p>
+
+support@cerave.com<br>
+info@cerave.com
+
+</p>
+
+</div>
+
+<div class="detail-card">
+
+<div class="icon">💬</div>
+
+<h3>Live Support</h3>
+
+<p>
+
+Available every day<br>
+9:00 AM – 8:00 PM
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="hours">
+
+<div class="hours-container">
+
+<div class="hours-image">
+
+<img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=900" alt="Skincare">
+
+</div>
+
+<div class="hours-box">
+
+<h2>Business Hours</h2>
+
+<ul>
+
+<li><span>Monday</span><span>9:00 AM – 6:00 PM</span></li>
+
+<li><span>Tuesday</span><span>9:00 AM – 6:00 PM</span></li>
+
+<li><span>Wednesday</span><span>9:00 AM – 6:00 PM</span></li>
+
+<li><span>Thursday</span><span>9:00 AM – 6:00 PM</span></li>
+
+<li><span>Friday</span><span>9:00 AM – 6:00 PM</span></li>
+
+<li><span>Saturday</span><span>10:00 AM – 4:00 PM</span></li>
+
+<li><span>Sunday</span><span>Closed</span></li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="map-section">
+
+<h2>Find Our Store</h2>
+
+<p>
+
+Visit our skincare center and meet our experts for personalized skincare guidance.
+
+</p>
+
+<div class="map">
+
+<iframe
+src="https://www.google.com/maps?q=New+York&output=embed"
+loading="lazy">
+</iframe>
+
+</div>
+
+</section>
+<style>
+
+/* FAQ */
+
+.faq{
+padding:90px 8%;
+background:#ffffff;
+}
+
+.faq h2{
+text-align:center;
+font-size:42px;
+color:#0057B8;
+margin-bottom:50px;
+}
+
+.faq-item{
+background:#f7fbff;
+padding:28px;
+border-radius:18px;
+margin-bottom:25px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.faq-item:hover{
+transform:translateY(-5px);
+}
+
+.faq-item h3{
+color:#0057B8;
+margin-bottom:12px;
+font-size:22px;
+}
+
+.faq-item p{
+color:#666;
+line-height:1.8;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+padding:90px 8%;
+background:#eef6ff;
+text-align:center;
+}
+
+.newsletter h2{
+font-size:42px;
+color:#0057B8;
+margin-bottom:18px;
+}
+
+.newsletter p{
+max-width:700px;
+margin:0 auto 35px;
+color:#666;
+line-height:1.8;
+}
+
+.subscribe-box{
+max-width:650px;
+margin:auto;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.subscribe-box input{
+flex:1;
+min-width:260px;
+padding:16px;
+border:1px solid #d6e5f7;
+border-radius:40px;
+outline:none;
+font-size:16px;
+}
+
+.subscribe-box button{
+padding:16px 35px;
+border:none;
+background:#0057B8;
+color:white;
+font-size:16px;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+.subscribe-box button:hover{
+background:#00489a;
+}
+
+/* CTA */
+
+.cta{
+padding:90px 8%;
+text-align:center;
+background:linear-gradient(135deg,#0057B8,#4A90E2);
+color:white;
+}
+
+.cta h2{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.cta p{
+max-width:760px;
+margin:auto;
+line-height:1.9;
+margin-bottom:35px;
+}
+
+.cta a{
+display:inline-block;
+padding:16px 42px;
+background:white;
+color:#0057B8;
+text-decoration:none;
+font-weight:600;
+border-radius:40px;
+transition:.3s;
+}
+
+.cta a:hover{
+transform:translateY(-5px);
+}
+
+/* FOOTER */
+
+footer{
+background:#0f2746;
+color:white;
+padding:70px 8% 30px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+margin-bottom:40px;
+}
+
+.footer-box h3{
+font-size:24px;
+margin-bottom:20px;
+}
+
+.footer-box p{
+line-height:1.8;
+color:#d6e5f7;
+}
+
+.footer-box ul{
+list-style:none;
+}
+
+.footer-box ul li{
+margin-bottom:12px;
+}
+
+.footer-box ul li a{
+text-decoration:none;
+color:#d6e5f7;
+transition:.3s;
+}
+
+.footer-box ul li a:hover{
+color:white;
+padding-left:6px;
+}
+
+.social-icons{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+
+.social-icons a{
+width:45px;
+height:45px;
+background:#0057B8;
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+font-size:20px;
+transition:.3s;
+}
+
+.social-icons a:hover{
+background:#4A90E2;
+transform:translateY(-4px);
+}
+
+.footer-bottom{
+border-top:1px solid rgba(255,255,255,.15);
+margin-top:20px;
+padding-top:20px;
+text-align:center;
+color:#d6e5f7;
+font-size:15px;
+}
+
+</style>
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h3>How long does it take to receive a response?</h3>
+<p>Our support team usually replies within 24 hours on business days.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I get personalized skincare advice?</h3>
+<p>Yes! Contact our skincare specialists for guidance based on your skin type and concerns.</p>
+</div>
+
+<div class="faq-item">
+<h3>Do you offer dermatologist-developed products?</h3>
+<p>Yes. Our skincare collection is inspired by dermatologist-developed formulas designed to support the skin barrier.</p>
+</div>
+
+</section>
+
+<section class="newsletter">
+
+<h2>Join Our Newsletter</h2>
+
+<p>
+
+Subscribe to receive skincare tips, new product launches, exclusive offers, and healthy skin advice delivered straight to your inbox.
+
+</p>
+
+<div class="subscribe-box">
+
+<input type="email" placeholder="Enter your email">
+
+<button>Subscribe</button>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Let's Build Your Best Skincare Routine</h2>
+
+<p>
+
+Whether you're just getting started or looking to improve your routine, we're here to help every step of the way.
+
+</p>
+
+<a href="services.html">Explore Services</a>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div class="footer-box">
+
+<h3>CeraVe</h3>
+
+<p>
+
+Developed with dermatologists, CeraVe provides skincare solutions that cleanse, hydrate, and restore the skin barrier for healthier-looking skin.
+
+</p>
+
+<div class="social-icons">
+
+<a href="#">f</a>
+<a href="#">📷</a>
+<a href="#">▶</a>
+<a href="#">𝕏</a>
+
+</div>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Support</h3>
+
+<ul>
+
+<li><a href="#">FAQs</a></li>
+<li><a href="#">Privacy Policy</a></li>
+<li><a href="#">Terms & Conditions</a></li>
+<li><a href="#">Shipping</a></li>
+<li><a href="#">Returns</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Contact</h3>
+
+<p>
+
+📍 123 Healthy Skin Avenue<br><br>
+
+📞 +1 (234) 567-8900<br><br>
+
+✉ support@cerave.com
+
+</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+© 2026 CeraVe. All Rights Reserved. Designed with 💙 for healthy, hydrated skin.
+
+</div>
+
+</footer>
+
+</body>
+</html>
